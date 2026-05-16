@@ -120,7 +120,7 @@ I enjoy building performant systems, solving real-world business problems, and c
 * GitHub: [GitHub Profile](https://github.com/ankitsendhav8)
 * LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/ankitsingh-sendhav)
 * Email: [ankitsendhav8@gmail.com](mailto:ankitsendhav8@gmail.com)
-
+* Phone: [ +91 8889523923 ](tel:+918889523923)
 ---
 
 ⭐ Open to exciting Full Stack, Node.js, Angular, and AI-focused opportunities.
