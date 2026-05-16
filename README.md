@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ankit Singh Sendhav
 
-🚀 Full Stack Developer | Angular | Node.js | REST APIs | AI-Driven Development  
-📍 India  
+🚀 Full Stack Developer (Angular (v8+), Node.js, Express.js, NestJS, MySQL, MongoDB) 
+📍 Dewas, Madhya Pradesh, India  
 📧 ankitsendhav8@gmail.com  
 
 ---
@@ -10,7 +10,7 @@
 
 I am a Full Stack Developer with 5+ years of experience building scalable web applications using Angular and Node.js.
 
-I specialize in:
+I am specialized in:
 - Clean frontend architecture
 - RESTful backend API design
 - Secure authentication systems
@@ -42,7 +42,7 @@ I combine strong engineering fundamentals with modern AI-assisted workflows to b
 ## 🛠 Tech Stack
 
 ### Frontend
-- Angular
+- Angular(v8+)
 - Ionic
 - TypeScript
 - JavaScript
@@ -55,10 +55,12 @@ I combine strong engineering fundamentals with modern AI-assisted workflows to b
 - Node.js
 - Express.js
 - REST APIs
+- NestJs
 
 ### Databases
 - MySQL
 - MSSQL
+- MongoDB
 
 ### Tools & Platforms
 - AWS Services
@@ -67,6 +69,11 @@ I combine strong engineering fundamentals with modern AI-assisted workflows to b
 - Postman
 - Agile Methodology
 
+### AI & Automation
+- Generative AI Integration
+- Prompt Engineering
+- AI-assisted Devlopmet
+- AI-Agent development
 ---
 
 ## 🏢 Professional Experience
