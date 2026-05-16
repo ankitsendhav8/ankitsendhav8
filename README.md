@@ -117,8 +117,8 @@ I enjoy building performant systems, solving real-world business problems, and c
 
 ## 📫 Connect With Me
 
-* GitHub: [GitHub Profile](https://github.com/ankitsendhav8?utm_source=chatgpt.com)
-* LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/ankitsingh-sendhav?utm_source=chatgpt.com)
+* GitHub: [GitHub Profile](https://github.com/ankitsendhav8)
+* LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/ankitsingh-sendhav)
 * Email: [ankitsendhav8@gmail.com](mailto:ankitsendhav8@gmail.com)
 
 ---
